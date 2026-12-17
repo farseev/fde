@@ -84,3 +84,9 @@ The English pages in this repo are now the template for every language (Python 3
   the header and footer show a dropdown (details.langsw) and the mobile menu lists every language.
   Clicks fire the GA4 event language_switch (track.js).
 - Sitemaps: sitemap.xml is an index of sitemap-en.xml (incl. the guide pages) and sitemap-<code>.xml.
+
+QR CODES (/qr/*.svg, Dec 2026)
+------------------------------
+The home page join cards show three QR codes (hidden on phones): whatsapp-chat.svg, whatsapp-group.svg and
+register-fde.svg. Each must encode the same URL as the button on its card. If the WhatsApp group invite is reset,
+replace the old chat.whatsapp.com link in every file AND regenerate qr/whatsapp-group.svg.

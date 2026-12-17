@@ -253,6 +253,8 @@ html:lang(zh) .display em,html:lang(ta) .display em{font-style:normal}
 .jcard h3{font-family:var(--display);font-weight:800;font-size:1.35rem;color:var(--ink);margin-bottom:.6rem}
 .jcard p{color:#615a53;font-size:.98rem;line-height:1.55;margin-bottom:1.6rem;flex:1}
 .jcard .btn{width:100%;justify-content:center}
+.jc-qr{display:none}
+@media (min-width:561px){.jc-qr{display:block;position:absolute;top:1.6rem;inset-inline-end:1.5rem;width:104px;height:104px}.jcard .jc-ic{margin-bottom:4rem}}
 
 /* ---------- footer ---------- */
 .footer{background:var(--true-black);color:var(--grey);padding-top:clamp(3.5rem,7vw,6rem);padding-bottom:2.5rem;border-top:1px solid var(--line-dark)}
