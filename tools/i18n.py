@@ -33,7 +33,7 @@ from urllib.parse import quote, unquote
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://faithdriven.sg"
 I18N = os.path.join(ROOT, "i18n")
-TODAY = "2026-11-08"
+TODAY = "2026-12-28"
 
 # code, url dir, hreflang, <html lang>, og:locale, native name, short label, "Language" label, extra Google font
 LANGS = [
